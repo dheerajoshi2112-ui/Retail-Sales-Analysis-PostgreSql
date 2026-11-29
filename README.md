@@ -1,5 +1,4 @@
 # Retail-Sales-Analysis-PostgreSql
-# Retail Sales Analysis using PostgreSQL
 
 ## Project Overview
 This project demonstrates an end-to-end retail sales data analysis workflow using PostgreSQL. The script covers database table creation, data cleaning and standardization, and exploratory data analysis (EDA) to answer 10 core business questions regarding sales performance, customer demographics, and purchasing patterns.
